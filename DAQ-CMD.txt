@@ -34,5 +34,5 @@ cmd: H //halt or stop
 cmd: n-ret //for data retrival  n'th test
 
 output: 
-
+n /n //  n -> n'th test
 time,r,r,r,.....r(n);\n //n->channe nos.
