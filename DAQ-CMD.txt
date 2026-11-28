@@ -1,0 +1,25 @@
+16 bit datalogger Command line Interface(case sensitive)
+------------------------------------------
+n= integer
+r= real number
+
+
+cmd: CN? // number of channel
+output: 8 //4,16,32
+
+cmd: SETSAMP-nS // It would set the sampling rate by n second, minimum 1S, S-Second,M-minute,H-Hour,D-day
+output: ok
+
+cmd: SETSAMP?
+Output: nS // example: 5S
+
+cmd: SETSL-nM // It would set the Sleeptime by n Minute, minimum 5M, S-Second,M-minute,H-Hour,D-day
+output: ok
+
+cmd: SETSL?
+Output: nS
+
+cmd: POLYCH-n // Setted Polynomial Factors for Channel n
+output: 1.0,2.0,0.01,0.001,0.0,0.0 // k0=1.0,k1=2.0,k2=0.01, k3=0.001,k4=0.0,k5=0.0  equation: y = (k5 * x^5) + (k4 * x^4) + (k3 * x^3) + (k2 * x^2) + (k1 * x) + k0
+
+cmd: SET-CHn-Kn-r // Set polynomial factor Kn=r for CHn // example: SET-CH1-K2-0.01
