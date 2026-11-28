@@ -14,12 +14,25 @@ cmd: SETSAMP?
 Output: nS // example: 5S
 
 cmd: SETSL-nM // It would set the Sleeptime by n Minute, minimum 5M, S-Second,M-minute,H-Hour,D-day
-output: ok
+output: ok\n
 
 cmd: SETSL?
-Output: nS
+Output: nS\n
 
 cmd: POLYCH-n // Setted Polynomial Factors for Channel n
-output: 1.0,2.0,0.01,0.001,0.0,0.0 // k0=1.0,k1=2.0,k2=0.01, k3=0.001,k4=0.0,k5=0.0  equation: y = (k5 * x^5) + (k4 * x^4) + (k3 * x^3) + (k2 * x^2) + (k1 * x) + k0
+output: 1.0,2.0,0.01,0.001,0.0,0.0;\n // k0=1.0,k1=2.0,k2=0.01, k3=0.001,k4=0.0,k5=0.0  equation: y = (k5 * x^5) + (k4 * x^4) + (k3 * x^3) + (k2 * x^2) + (k1 * x) + k0
 
 cmd: SET-CHn-Kn-r // Set polynomial factor Kn=r for CHn // example: SET-CH1-K2-0.01
+
+
+cmd: S  // for start aquisition
+output1: n \n // n-> test number
+output2: r,r,r,.....r(n);\n //n->channe nos.
+
+cmd: H //halt or stop
+
+cmd: n-ret //for data retrival  n'th test
+
+output: 
+
+time,r,r,r,.....r(n);\n //n->channe nos.
